@@ -1,0 +1,6 @@
+{
+  "name": "Rudran",
+  "description": "Generative AI assistant for activated alumina fluoride water filters with Vritra safety guard, Mayastra maintenance planner, and Bali AI helper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
